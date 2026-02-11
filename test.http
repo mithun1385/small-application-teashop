@@ -1,0 +1,29 @@
+GET http://localhost:4004/odata/v4/tea/teas
+
+###
+# POST METHOD 
+POST http://localhost:4004/odata/v4/tea/teas
+Content-Type: application/json
+
+{
+  "name": " ginger Tea",
+  "price": 15,
+  "stock": 70
+}
+###
+
+# sell tea 
+POST http://localhost:4004/odata/v4/tea/sellTea
+Content-Type: application/json
+Accept: application/json
+
+{
+  "teaID": "eb41020c-0d5a-4df9-b033-9feadb6b25b1",
+  "qty": 49
+}
+
+
+
+
+
+

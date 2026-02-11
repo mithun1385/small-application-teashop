@@ -1,0 +1,26 @@
+{
+  "name": "small-application",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+    "cds":{
+   "requires": {
+    "db": {
+      "kind": "sqlite", 
+      "credentials": {
+        "url": "db/my-bookshop.sqlite"
+      }
+    }
+  }
+  },
+  "private": true
+}
