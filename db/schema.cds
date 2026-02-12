@@ -3,7 +3,7 @@ namespace teashop;
 using { cuid } from '@sap/cds/common';
 
 entity Teas : cuid {
-  name  : String;
+  name  : String ;
   price : Decimal;
   stock : Integer;
   

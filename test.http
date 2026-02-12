@@ -6,7 +6,7 @@ POST http://localhost:4004/odata/v4/tea/teas
 Content-Type: application/json
 
 {
-  "name": " ginger Tea",
+  "name": "y",
   "price": 15,
   "stock": 70
 }
